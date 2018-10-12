@@ -1,0 +1,1 @@
+You might want to load some assets that have been processed by webpack. For example when you set images as a background in a css file and you 
