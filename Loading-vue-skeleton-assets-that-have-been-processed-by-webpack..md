@@ -1,4 +1,3 @@
-## Description: 
 In some cases you might want to load assets that have been processed by webpack. For example when you set images as a background in css but you still want to load them before your site is actually displayed. 
 
 ## Step 1: 
